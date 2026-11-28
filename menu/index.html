@@ -1,16 +1,19 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="sr-Latn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0; url=../#meni" />
-  <title>Klas 024 — Meni</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Klas 024 · Meni</title>
   <script>
-    window.location.replace('../#meni');
+    const query = new URLSearchParams(location.search);
+    const lang = query.get('lang');
+    const page = ['en', 'hu'].includes(lang) ? lang + '.html' : 'index.html';
+    query.delete('lang');
+    const destination = new URL('../' + page, location.href);
+    destination.search = query.toString();
+    destination.hash = 'meni';
+    location.replace(destination.href);
   </script>
 </head>
-<body>
-  <p>Otvaranje menija...</p>
-  <p><a href="../#meni">Kliknite ovde ako se meni ne otvori automatski.</a></p>
-</body>
+<body><a href="../index.html#meni">Meni</a> · <a href="../hu.html#meni">Étlap</a> · <a href="../en.html#meni">Menu</a></body>
 </html>
