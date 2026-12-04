@@ -1164,6 +1164,30 @@
     "en": "Cream shortcrust pie"
   },
   {
+    "id": 114,
+    "name": "Cimet roll sa belom glazurom",
+    "category": "Kolači, kafa i pića",
+    "price": "180 RSD",
+    "image": "media/products/114.webp",
+    "featured": false,
+    "description": "",
+    "hu": "Fahéjas tekercs fehér mázzal",
+    "src": "media/products/114.webp",
+    "en": "Cinnamon roll with white icing"
+  },
+  {
+    "id": 115,
+    "name": "Cimet roll sa pistaćem",
+    "category": "Kolači, kafa i pića",
+    "price": "180 RSD",
+    "image": "media/products/115.webp",
+    "featured": false,
+    "description": "",
+    "hu": "Pisztáciás fahéjas tekercs",
+    "src": "media/products/115.webp",
+    "en": "Pistachio cinnamon roll"
+  },
+  {
     "id": 67,
     "name": "Lisnato višnja",
     "category": "Kolači, kafa i pića",
